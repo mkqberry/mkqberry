@@ -10,6 +10,14 @@ Data engineer in Istanbul. I build distributed ETL on Spark and run the big data
 
 Python, SQL, Bash, PySpark, Airflow, Kafka, Hadoop (HDFS, YARN), Hive, Impala, Cloudera, Docker, Ansible, Prometheus, Grafana, FastAPI, PostgreSQL, Redis, PyTorch, Hugging Face
 
+### Projects
+
+- [spark-etl-validation](https://github.com/mkqberry/spark-etl-validation): moving a Hive-style SQL transform to PySpark and proving both return the same rows before cutover.
+- [airflow-data-quality-checks](https://github.com/mkqberry/airflow-data-quality-checks): one Airflow DAG for daily partition checks with a MAD baseline, missing and stale partitions, late arrivals and backfill.
+- [capacity-forecast-report](https://github.com/mkqberry/capacity-forecast-report): capacity threshold forecasts with Monte Carlo and an LLM summary whose numbers are checked against computed facts.
+
+These use synthetic data and rebuild patterns from my day-to-day work.
+
 ### Selected work
 
 - Spark ETL tuning: bin-packing file distribution and resource tuning gave about 3x throughput on about 1 TB per day.
